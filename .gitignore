@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+venv/
+__pycache__/
+*.pyc
+
+# Environment
+.env
+*.env.local
+
+# Build output
+dist/
+web_dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Hermes runtime
+*.db
+*.db-journal
+sessions/
+memory_store.db
+
+# Logs
+*.log

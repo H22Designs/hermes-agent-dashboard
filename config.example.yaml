@@ -1,0 +1,47 @@
+# Hermes Agent Dashboard — Example Configuration
+# Copy to ~/.hermes/config.yaml and customize
+
+model:
+  base_url: https://inference-api.nousresearch.com/v1
+  default: xiaomi/mimo-v2-pro
+  provider: nous
+
+agent:
+  max_turns: 90
+  gateway_timeout: 1800
+  reasoning_effort: high
+
+terminal:
+  backend: local
+  timeout: 180
+  persistent_shell: true
+
+display:
+  compact: true
+  personality: technician
+  show_reasoning: true
+  streaming: true
+  show_cost: true
+  skin: mono
+
+memory:
+  memory_enabled: true
+  user_profile_enabled: true
+  provider: holographic
+
+dashboard:
+  theme: mono
+
+compression:
+  enabled: true
+  threshold: 0.5
+  target_ratio: 0.2
+  protect_last_n: 20
+
+security:
+  redact_secrets: true
+  tirith_enabled: true
+
+approvals:
+  mode: manual
+  timeout: 60
